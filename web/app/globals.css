@@ -1,0 +1,39 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@import "../public/style.css";
+:root {
+  --ink: #14213d;
+  --accent: #fca311;
+}
+.orange {
+  background: #fca311;
+  color: #14213d;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.filters > * {
+  padding: 10px;
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  max-width: 100%;
+}
+footer button {
+  color: inherit;
+}
+.trip {
+  flex-wrap: wrap;
+}
+@media (max-width: 700px) {
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+  nav button {
+    font-size: 13px;
+  }
+}
